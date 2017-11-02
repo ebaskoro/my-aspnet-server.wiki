@@ -1,1 +1,1 @@
-My ASP.NET Server (c) 2016 Baskoro.Org
+My ASP.NET Server © 2016 Baskoro.Org
